@@ -1,0 +1,64 @@
+name: Bug report
+description: Something in Crewbar doesn't work the way the README says.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. If this is a way to get something allowed that shouldn't be, please don't post it here. Report it privately instead, as [the security policy](https://github.com/yan-debuger/crewbar/security/policy) explains.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you saw, and what you expected instead.
+      placeholder: |
+        Claude Code asked to run `git status`. The card had an orange Hold to Allow button.
+        I expected a plain Allow, because git status is on the list.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      description: Steps, or the command the agent tried to run. If it's about a card, the hook input (the JSON) is the most useful thing you can paste.
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Crewbar version or commit
+      description: Run `git rev-parse --short HEAD` in your clone.
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "26.2"
+    validations:
+      required: true
+  - type: checkboxes
+    id: agents
+    attributes:
+      label: Which agents are involved
+      options:
+        - label: Claude Code
+        - label: Codex
+        - label: Antigravity
+        - label: Cursor or Grok Build
+        - label: Doubao Work
+        - label: Something else (say which below)
+  - type: input
+    id: agent-versions
+    attributes:
+      label: Agent versions
+      description: For example the output of `claude --version` or `codex --version`.
+    validations:
+      required: false
+  - type: textarea
+    id: picture
+    attributes:
+      label: Screenshot
+      description: Optional. The card itself is left out of screenshots on purpose, so a phone photo or a description of it is fine.
+    validations:
+      required: false

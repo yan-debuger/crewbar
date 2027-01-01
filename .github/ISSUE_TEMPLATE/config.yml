@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security problem privately
+    url: https://github.com/yan-debuger/crewbar/security/advisories/new
+    about: A way to get something allowed that shouldn't be. Please don't post these in public.
+  - name: Installed it? Say so here
+    url: https://github.com/yan-debuger/crewbar/discussions
+    about: Crewbar has no analytics, so a one-line comment in the pinned discussion is how I know it's being used.

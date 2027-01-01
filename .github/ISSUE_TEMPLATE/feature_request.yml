@@ -1,0 +1,40 @@
+name: Idea or request
+description: Something Crewbar could do, or do differently.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Crewbar tries to stay small. It goes online only for things you ask for and never reads the sign-ins in your apps, so an idea that needs it to phone home or to read those will probably get a no, even a good one. Everything else is fair game.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do
+      description: The situation, in your own words. "I run three Codex sessions and lose track of which one is waiting" helps more than "add a list view".
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help
+      description: How you picture it working. Rough is fine.
+    validations:
+      required: false
+  - type: checkboxes
+    id: agents
+    attributes:
+      label: Which agents is this about
+      options:
+        - label: Claude Code
+        - label: Codex
+        - label: Antigravity
+        - label: Cursor or Grok Build
+        - label: Doubao Work
+        - label: One Crewbar doesn't read yet (say which below)
+  - type: textarea
+    id: now
+    attributes:
+      label: What you do today instead
+      description: Optional. A workaround, another app, a script.
+    validations:
+      required: false
